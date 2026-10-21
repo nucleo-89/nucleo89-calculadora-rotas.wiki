@@ -39,7 +39,7 @@
 -   [Sugestão de organização da Wiki do
     GitHub](#-sugesto-de-organizao-da-wiki-do-github)
 
-1.  Apresentação
+## 1. Apresentação
 
 O NÚCLEO 89 é uma calculadora operacional para registrar rotas de
 entrega, estimar custos do veículo e acompanhar indicadores de
@@ -56,7 +56,7 @@ Esta documentação descreve a interface v4 analisada no código-fonte.
 Valores padrão e opções podem mudar em versões futuras; confira sempre
 os campos que aparecem na versão instalada.
 
-2.  Acesso e organização da interface
+## 2. Acesso e organização da interface
 
 Aplicativo publicado:
 https://nucleo-89.github.io/nucleo89-calculadora-rotas/
@@ -73,7 +73,7 @@ O aplicativo pode ser instalado como PWA quando o navegador e o
 dispositivo oferecem suporte. A instalação cria um atalho e pode
 facilitar o acesso, mas não substitui o backup dos dados.
 
-3.  Como preencher uma rota --- Identificação
+## 3. Como preencher uma rota --- Identificação
 
 ### Data da rota
 
@@ -109,7 +109,7 @@ Anotações livres sobre contexto que ajude a interpretar os números:
 chuva, trânsito, espera, dificuldade de acesso, falha no aplicativo,
 desvio ou outro fato relevante.
 
-4.  Distância, tempo e pagamento
+## 4. Distância, tempo e pagamento
 
 ### Hodômetro inicial (km)
 
@@ -159,7 +159,7 @@ Despesas reais da rota que não são calculadas por quilômetro, como
 pedágio e estacionamento. Não repita aqui valores já registrados em
 outro campo.
 
-5.  Entregas e produtividade
+## 5. Entregas e produtividade
 
 ### Quantidade de paradas previstas
 
@@ -223,7 +223,7 @@ adicional ou outra exigência operacional. Use as observações para
 explicar o motivo. O campo é registrado no relatório, mas não entra
 diretamente na fórmula financeira atual.
 
-6.  Combustível
+## 6. Combustível
 
 ### Preço pago por litro (R\$/L)
 
@@ -254,7 +254,7 @@ Campo opcional de comparação. O valor real é mostrado ao lado da
 estimativa e a diferença é informada, mas o gasto real não é somado
 novamente ao custo total. Use-o para avaliar a qualidade da estimativa.
 
-7.  Desgaste e demais custos do veículo
+## 7. Desgaste e demais custos do veículo
 
 ### Manutenção e reparos (R\$/km)
 
@@ -294,7 +294,7 @@ Valor de contribuição ou tributo que o usuário decidiu alocar a esta
 rota. O aplicativo não calcula automaticamente obrigação tributária,
 alíquota ou regularidade fiscal.
 
-8.  Detalhes para relatório
+## 8. Detalhes para relatório
 
 ### Horário de início e horário de término
 
@@ -323,7 +323,7 @@ Esses campos ajudam a transformar os números em um registro operacional
 interpretável. Um relatório com contexto é mais útil do que uma lista de
 valores sem explicação.
 
-9.  Indicadores e fórmulas
+## 9. Indicadores e fórmulas
 
 ### Receita considerada
 
@@ -393,7 +393,7 @@ valores sem explicação.
 
 `Resultado após custos informados ÷ pacotes entregues com sucesso.`
 
-10. Como interpretar os resultados
+## 10. Como interpretar os resultados
 
 Resultado positivo significa que a receita informada supera os custos
 cadastrados. Não significa necessariamente lucro contábil: custos não
@@ -418,7 +418,7 @@ Compare rotas com critérios consistentes. Se numa rota você contar uma
 parada por endereço e em outra por pacote, os indicadores deixam de ser
 comparáveis.
 
-11. Avisos automáticos e conferências
+## 11. Avisos automáticos e conferências
 
 A calculadora pode mostrar avisos quando: o hodômetro final é menor que
 o inicial; o tempo de motor parado supera a duração total; os horários
@@ -432,19 +432,19 @@ Avisos não significam necessariamente que os dados estão errados. Podem
 indicar diferenças de critério, tentativas repetidas, mudança de dia,
 divergência da plataforma ou um campo que precisa ser conferido.
 
-12. Histórico local: salvar, carregar e excluir
+## 12. Histórico local: salvar, carregar e excluir
 
-13. Preencha os campos da rota e confira os resultados.
+## 13. Preencha os campos da rota e confira os resultados.
 
-14. Clique em "Salvar rota no histórico" para guardar o registro neste
+## 14. Clique em "Salvar rota no histórico" para guardar o registro neste
     navegador/perfil.
 
-15. Use a lista "Rotas salvas" para selecionar uma rota.
+## 15. Use a lista "Rotas salvas" para selecionar uma rota.
 
-16. Clique em "Carregar selecionada" para recuperar seus dados no
+## 16. Clique em "Carregar selecionada" para recuperar seus dados no
     formulário.
 
-17. Use "Excluir selecionada" somente quando realmente quiser remover a
+## 17. Use "Excluir selecionada" somente quando realmente quiser remover a
     rota selecionada do histórico.
 
 O histórico utiliza o armazenamento local do navegador. Ele não é uma
@@ -453,7 +453,7 @@ computador. Limpar dados do site/navegador, usar outro perfil ou
 desinstalar/reconfigurar o navegador pode tornar os registros
 indisponíveis.
 
-13. Backup e restauração JSON
+## 13. Backup e restauração JSON
 
 O backup JSON é uma cópia dos registros do histórico em formato de
 dados. Ele é diferente de um relatório CSV ou TXT: foi feito para
@@ -475,7 +475,7 @@ A importação não deve ser tratada como substituta de manter cópias
 separadas. Se um backup for importante, faça uma segunda cópia antes de
 importar ou alterar os dados.
 
-14. Exportações e relatórios
+## 14. Exportações e relatórios
 
 ### Exportar relatório CSV
 
@@ -505,7 +505,7 @@ O CSV é um relatório de leitura/análise; o JSON é o backup destinado a
 preservar e restaurar o histórico. Não use um CSV como se fosse arquivo
 de backup.
 
-15. Painel de Ganhos
+## 15. Painel de Ganhos
 
 O painel consolida as rotas salvas no histórico local. Rotas apenas
 preenchidas na calculadora, mas não salvas, não entram nos totais.
@@ -532,7 +532,7 @@ O painel recalcula os custos com os dados salvos. Assim como na
 calculadora individual, valores não preenchidos não são presumidos, e o
 saldo deve ser entendido como estimativa operacional.
 
-16. Privacidade, armazenamento e boas práticas
+## 16. Privacidade, armazenamento e boas práticas
 
 O código analisado calcula os indicadores no navegador e usa o
 armazenamento local do navegador para o histórico. Isso significa que os
@@ -550,7 +550,7 @@ atualização do aplicativo pode levar algum tempo para aparecer em uma
 instalação já aberta; se algo parecer desatualizado, feche e reabra o
 app e verifique a versão publicada.
 
-17. Limites importantes
+## 17. Limites importantes
 
 O NÚCLEO 89 é uma ferramenta de apoio operacional. Não é sistema
 contábil, fiscal, folha de pagamento ou calculadora oficial de
@@ -568,7 +568,7 @@ extratos de pagamento e não confirma a exatidão dos dados da plataforma.
 O usuário é responsável por revisar entradas e guardar documentos de
 suporte.
 
-18. Perguntas frequentes e solução de problemas
+## 18. Perguntas frequentes e solução de problemas
 
 ### Por que minhas rotas não aparecem no outro dispositivo?
 
@@ -610,7 +610,7 @@ histórico".
 Não automaticamente. É um saldo operacional estimado com os custos
 cadastrados; despesas ausentes e obrigações podem alterar o resultado.
 
-19. Sugestão de organização da Wiki do GitHub
+## 19. Sugestão de organização da Wiki do GitHub
 
 A Wiki do GitHub normalmente é organizada em páginas Markdown, não como
 um PDF único que se transforma automaticamente em página. O PDF pode ser
